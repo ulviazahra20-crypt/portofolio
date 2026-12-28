@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV dan portofolio pribadi Ulvia Zahra, mahasiswa S1 Informatika Medis.">
+  <title>Ulvia Zahra | Personal CV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          ink: "#23354D", muted: "#66788F", skysoft: "#EAF4FC",
+          powder: "#D7EAF8", bluegray: "#A9C8E2", accent: "#5D8FB8",
+          lavender: "#F1F0FA", paper: "#F8FBFE"
+        },
+        boxShadow: { soft: "0 18px 50px rgba(57, 93, 128, .10)" },
+        fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] }
+      }}
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-paper text-ink antialiased">
+  <div class="fixed -left-28 top-40 h-72 w-72 rounded-full bg-powder/50 blur-3xl pointer-events-none"></div>
+  <div class="fixed -right-24 top-[38rem] h-80 w-80 rounded-full bg-lavender blur-3xl pointer-events-none"></div>
+
+  <header class="sticky top-0 z-50 border-b border-white/70 bg-white/80 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Navigasi utama">
+      <a href="#beranda" class="flex items-center gap-2 font-bold tracking-tight text-ink">
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-skysoft text-accent">UZ</span>
+        <span>Ulvia Zahra<span class="text-accent">.</span></span>
+      </a>
+      <button id="menuButton" class="rounded-xl border border-slate-200 p-2 text-ink md:hidden" aria-label="Buka menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="navLinks" class="hidden absolute left-0 right-0 top-full flex-col gap-1 border-b border-slate-100 bg-white p-4 shadow-lg md:static md:flex md:flex-row md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+        <a class="nav-link" href="#tentang">Tentang</a>
+        <a class="nav-link" href="#pendidikan">Pendidikan</a>
+        <a class="nav-link" href="#pengalaman">Pengalaman</a>
+        <a class="nav-link" href="#keahlian">Keahlian</a>
+        <a class="rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-accent" href="#kontak">Hubungi Saya</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative mx-auto max-w-6xl px-5 lg:px-8">
+    <section id="beranda" class="grid min-h-[690px] items-center gap-12 py-16 md:grid-cols-[1.08fr_.92fr] md:py-24">
+      <div class="order-2 md:order-1">
+        <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-bluegray/40 bg-white/80 px-4 py-2 text-sm font-medium text-accent shadow-sm">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span> Mahasiswa · S1 Informatika Medis
+        </div>
+        <p class="mb-3 text-sm font-bold uppercase tracking-[.22em] text-accent">Halo, selamat datang!</p>
+        <h1 class="max-w-2xl font-display text-5xl font-bold leading-[1.12] tracking-tight text-ink sm:text-6xl lg:text-7xl">
+          Saya <span class="text-accent">Ulvia Zahra</span>
+        </h1>
+        <p class="mt-7 max-w-xl text-lg leading-8 text-muted">
+          Mahasiswa Informatika Medis yang memiliki rasa ingin tahu tinggi, senang mempelajari hal baru, dan terus berusaha mengembangkan kemampuan diri.
+        </p>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href="#tentang" class="rounded-full bg-ink px-7 py-3.5 text-sm font-semibold text-white shadow-soft transition hover:-translate-y-1 hover:bg-accent">Kenali Saya</a>
+          <a href="#pendidikan" class="rounded-full border border-bluegray/70 bg-white px-7 py-3.5 text-sm font-semibold text-ink transition hover:-translate-y-1 hover:border-accent">Lihat Pendidikan</a>
+        </div>
+        <div class="mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm text-muted">
+          <span class="inline-flex items-center gap-2"><span class="text-accent">✉</span> ulviazahra20@gmail.com</span>
+          <span class="inline-flex items-center gap-2"><span class="text-accent">⌖</span> Aceh Utara, Indonesia</span>
+        </div>
+      </div>
+      <div class="order-1 flex justify-center md:order-2">
+        <div class="photo-wrap relative">
+          <div class="absolute -left-7 top-12 h-24 w-24 rounded-[2rem] bg-lavender"></div>
+          <div class="absolute -right-6 bottom-12 h-28 w-28 rounded-full border-[14px] border-powder/80"></div>
+          <div class="relative h-[390px] w-[300px] overflow-hidden rounded-[10rem_10rem_2rem_2rem] border-[10px] border-white bg-skysoft shadow-soft sm:h-[470px] sm:w-[360px]">
+            <img src="assets/foto-ulvia.webp" alt="Foto profil Ulvia Zahra" class="h-full w-full object-cover object-center">
+          </div>
+          <div class="absolute -bottom-5 -left-8 rounded-2xl border border-white bg-white px-5 py-4 shadow-soft">
+            <p class="text-xs font-semibold uppercase tracking-wider text-muted">Mahasiswa</p>
+            <p class="mt-1 font-bold text-ink">Universitas Bumi Persada</p>
+          </div>
+          <div class="absolute -right-5 top-10 rounded-2xl bg-white px-4 py-3 shadow-soft">
+            <span class="text-xl">✦</span><span class="ml-2 text-sm font-semibold text-ink">Always learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="scroll-mt-24 py-16">
+      <div class="section-heading">
+        <span class="eyebrow">Perkenalan</span>
+        <h2>Tentang <span class="text-accent">Saya</span></h2>
+        <p>Beberapa informasi singkat tentang diri dan latar belakang saya.</p>
+      </div>
+      <div class="grid gap-6 md:grid-cols-[.9fr_1.1fr]">
+        <div class="rounded-3xl bg-ink p-8 text-white shadow-soft">
+          <div class="mb-6 grid h-12 w-12 place-items-center rounded-2xl bg-white/10 text-2xl">♡</div>
+          <h3 class="font-display text-2xl font-bold">Terus belajar, terus bertumbuh.</h3>
+          <p class="mt-4 leading-7 text-blue-100/80">Saya senang mempelajari sesuatu yang belum saya kuasai, terutama hal-hal yang menarik minat saya. Saya percaya setiap proses belajar dapat menjadi kesempatan untuk berkembang.</p>
+        </div>
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div class="info-card"><span>Nama lengkap</span><strong>Ulvia Zahra</strong></div>
+          <div class="info-card"><span>NIM</span><strong>2557305002</strong></div>
+          <div class="info-card"><span>Tempat, tanggal lahir</span><strong>Aceh Utara, 30 Juni 2007</strong></div>
+          <div class="info-card"><span>Status</span><strong>Mahasiswa</strong></div>
+          <div class="info-card sm:col-span-2"><span>Alamat</span><strong>Desa U Baro, Kecamatan Cot Girek, Kabupaten Aceh Utara</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pendidikan" class="scroll-mt-24 py-16">
+      <div class="section-heading">
+        <span class="eyebrow">Perjalanan belajar</span>
+        <h2>Riwayat <span class="text-accent">Pendidikan</span></h2>
+        <p>Perjalanan pendidikan yang telah saya tempuh hingga saat ini.</p>
+      </div>
+      <div class="relative mx-auto max-w-3xl">
+        <div class="timeline-line"></div>
+                <div class="relative mb-6 flex gap-5">
+          <div class="relative z-10 mt-5 grid h-11 w-11 shrink-0 place-items-center rounded-2xl border-4 border-paper bg-powder text-sm font-bold text-ink">4</div>
+          <div class="w-full rounded-2xl border border-bluegray/30 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="text-xs font-bold uppercase tracking-[.16em] text-accent">Perguruan Tinggi</span>
+            <h3 class="mt-2 text-lg font-bold text-ink">Universitas Bumi Persada</h3>
+            <p class="mt-1 text-sm text-muted">S1 Informatika Medis</p>
+            <span class="mt-3 inline-block rounded-full bg-skysoft px-3 py-1 text-xs font-semibold text-accent">Saat ini</span>          </div>
+        </div>
+                <div class="relative mb-6 flex gap-5">
+          <div class="relative z-10 mt-5 grid h-11 w-11 shrink-0 place-items-center rounded-2xl border-4 border-paper bg-powder text-sm font-bold text-ink">3</div>
+          <div class="w-full rounded-2xl border border-bluegray/30 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="text-xs font-bold uppercase tracking-[.16em] text-accent">SMA/SMK</span>
+            <h3 class="mt-2 text-lg font-bold text-ink">SMA Islam Dayah Darul Muta&#039;allimin</h3>
+            <p class="mt-1 text-sm text-muted">Pendidikan menengah atas</p>
+                      </div>
+        </div>
+                <div class="relative mb-6 flex gap-5">
+          <div class="relative z-10 mt-5 grid h-11 w-11 shrink-0 place-items-center rounded-2xl border-4 border-paper bg-powder text-sm font-bold text-ink">2</div>
+          <div class="w-full rounded-2xl border border-bluegray/30 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="text-xs font-bold uppercase tracking-[.16em] text-accent">SMP</span>
+            <h3 class="mt-2 text-lg font-bold text-ink">SMP Negeri 2 Cot Girek</h3>
+            <p class="mt-1 text-sm text-muted">Pendidikan menengah pertama</p>
+                      </div>
+        </div>
+                <div class="relative mb-6 flex gap-5">
+          <div class="relative z-10 mt-5 grid h-11 w-11 shrink-0 place-items-center rounded-2xl border-4 border-paper bg-powder text-sm font-bold text-ink">1</div>
+          <div class="w-full rounded-2xl border border-bluegray/30 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="text-xs font-bold uppercase tracking-[.16em] text-accent">SD</span>
+            <h3 class="mt-2 text-lg font-bold text-ink">SD Negeri 11 Cot Girek</h3>
+            <p class="mt-1 text-sm text-muted">Pendidikan dasar</p>
+                      </div>
+        </div>
+              </div>
+    </section>
+
+    <section id="pengalaman" class="scroll-mt-24 py-16">
+      <div class="section-heading">
+        <span class="eyebrow">Pengalaman & pencapaian</span>
+        <h2>Hal yang Pernah <span class="text-accent">Saya Capai</span></h2>
+        <p>Saya masih dalam tahap membangun pengalaman dan terus terbuka untuk kesempatan baru.</p>
+      </div>
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="feature-card"><div class="feature-icon">✧</div><h3>Pengalaman Kerja</h3><p>Saat ini saya belum memiliki pengalaman kerja. Saya siap belajar dan menambah pengalaman ke depannya.</p></article>
+        <article class="feature-card"><div class="feature-icon">◎</div><h3>Pengalaman Organisasi</h3><p>Saat ini saya belum memiliki pengalaman organisasi dan terbuka untuk belajar bekerja dalam tim.</p></article>
+        <article class="feature-card"><div class="feature-icon">🏅</div><h3>Prestasi</h3><p>Pernah meraih prestasi di kelas. Saya ingin terus meningkatkan kemampuan dan hasil belajar.</p></article>
+      </div>
+    </section>
+
+    <section id="keahlian" class="scroll-mt-24 py-16">
+      <div class="section-heading">
+        <span class="eyebrow">Kemampuan diri</span>
+        <h2>Keahlian & <span class="text-accent">Minat</span></h2>
+        <p>Kemampuan dasar yang sedang saya gunakan dan kembangkan.</p>
+      </div>
+      <div class="rounded-3xl border border-bluegray/30 bg-white p-7 shadow-sm md:p-10">
+        <div class="flex flex-wrap gap-3">
+                      <span class="rounded-full border border-bluegray/40 bg-skysoft/70 px-5 py-3 text-sm font-semibold text-ink">Pengoperasian komputer dasar</span>
+                      <span class="rounded-full border border-bluegray/40 bg-skysoft/70 px-5 py-3 text-sm font-semibold text-ink">Microsoft Word (dasar)</span>
+                      <span class="rounded-full border border-bluegray/40 bg-skysoft/70 px-5 py-3 text-sm font-semibold text-ink">Microsoft PowerPoint (dasar)</span>
+                      <span class="rounded-full border border-bluegray/40 bg-skysoft/70 px-5 py-3 text-sm font-semibold text-ink">Microsoft Excel (dasar)</span>
+                      <span class="rounded-full border border-bluegray/40 bg-skysoft/70 px-5 py-3 text-sm font-semibold text-ink">Semangat mempelajari hal baru</span>
+                      <span class="rounded-full border border-bluegray/40 bg-skysoft/70 px-5 py-3 text-sm font-semibold text-ink">Rasa ingin tahu dan kemauan berkembang</span>
+                  </div>
+        <div class="mt-8 rounded-2xl bg-lavender/70 p-6">
+          <p class="font-display text-xl font-bold text-ink">Hal yang saya sukai</p>
+          <p class="mt-2 leading-7 text-muted">Mempelajari hal-hal baru yang belum saya kuasai, mencoba pengalaman yang menarik, dan mengembangkan diri secara bertahap.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="scroll-mt-24 py-16">
+      <div class="overflow-hidden rounded-[2rem] bg-gradient-to-br from-ink via-[#34516F] to-accent p-8 text-white shadow-soft md:p-12">
+        <div class="grid items-center gap-10 md:grid-cols-[1fr_auto]">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[.2em] text-blue-100">Mari terhubung</span>
+            <h2 class="mt-3 font-display text-3xl font-bold md:text-4xl">Terima kasih sudah berkunjung!</h2>
+            <p class="mt-4 max-w-xl leading-7 text-blue-100/85">Saya senang dapat terhubung, bertukar informasi, dan mendapatkan kesempatan untuk terus belajar.</p>
+          </div>
+          <div class="flex flex-col gap-3">
+            <a class="contact-link" href="mailto:ulviazahra20@gmail.com">✉ <span>ulviazahra20@gmail.com</span></a>
+            <a class="contact-link" href="https://wa.me/6282276044915" target="_blank" rel="noopener">◉ <span>WhatsApp</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-10 border-t border-bluegray/20 bg-white/70">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-5 py-7 text-center text-sm text-muted md:flex-row lg:px-8">
+      <p>© 2026 Ulvia Zahra. Dibuat dengan semangat belajar.</p>
+      <a href="#beranda" class="font-semibold text-accent hover:text-ink">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
